@@ -1,0 +1,31 @@
+# marketerarif — Arif Hossain (Full Profile)
+
+## Overview
+Arif Hossain (known online as **marketerarif**) is a Performance Marketing & Server-Side Conversion Tracking Specialist helping e-commerce and lead-generation businesses scale profitably with paid media and accurate first-party conversion attribution.
+
+## Contact
+- Brand / Keyword: marketerarif
+- Name: Arif Hossain
+- Email: office.tbgtm@gmail.com
+- Phone: +8801749827904
+- WhatsApp: https://wa.me/+8801749827904
+- Website: https://marketerarif.com/
+
+## Core Skills & Platforms
+1. **Google Ads**: Search, Google Shopping, Performance Max (PMax), YouTube Ads, Google Enhanced Conversions.
+2. **Meta Ads**: Facebook & Instagram full-funnel acquisition, Advantage+ Shopping, dynamic product catalogs, Meta Conversions API (CAPI) with browser/server deduplication.
+3. **TikTok Ads**: Creative testing frameworks, Spark Ads, conversion campaigns, TikTok Events API.
+4. **Server-Side Conversion Tracking**: Google Tag Manager (GTM) Server Container, Stape hosting, GA4 ecommerce event schemas, first-party data pipelines, and Event Match Quality optimization.
+
+## Featured Projects
+- **Google Ads E-Commerce Scaling**: Structured Search, Shopping, and Performance Max campaigns with segmented product feeds and Enhanced Conversions.
+- **Meta Ads Full-Funnel Acquisition**: Prospecting and retargeting funnels across Facebook and Instagram using Advantage+ Shopping and Meta CAPI deduplication.
+- **TikTok Ads Conversion Funnel**: High-velocity creative testing and Spark Ads backed by TikTok Events API.
+- **Server-Side Conversion Tracking**: First-party server-side tagging via GTM Server Container to recover lost conversions and improve attribution accuracy.
+
+## Experience
+- **2023 - Present**: Senior Performance Marketing & Tracking Specialist (Freelance & Consulting)
+- **2022 - 2023**: Paid Media & Conversion Tracking Specialist (Digital Growth Agency)
+- **2021 - 2022**: Meta & TikTok Ads Strategist (D2C Performance Team)
+- **2020 - 2021**: Google Ads & Analytics Specialist (Performance Marketing Studio)
+

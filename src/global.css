@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+body {
+  @apply leading-[normal] m-0 bg-black text-lightgray-100 overflow-x-hidden;
+}
+*,
+::before,
+::after {
+  border-width: 0;
+}
+
+@keyframes neon-blink {
+  0%,
+  100% {
+    box-shadow:
+      0 0 8px rgba(37, 211, 102, 0.75),
+      0 0 18px rgba(37, 211, 102, 0.5),
+      0 0 32px rgba(37, 211, 102, 0.35);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow:
+      0 0 14px rgba(57, 255, 130, 0.95),
+      0 0 28px rgba(37, 211, 102, 0.8),
+      0 0 48px rgba(37, 211, 102, 0.6);
+    transform: scale(1.06);
+  }
+}
+
+.whatsapp-neon-blink {
+  animation: neon-blink 1.6s ease-in-out infinite;
+}
+
+@keyframes skill-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.skill-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: skill-marquee 24s linear infinite;
+  will-change: transform;
+}
+
+.skill-marquee-wrapper:hover .skill-marquee-track {
+  animation-play-state: paused;
+}

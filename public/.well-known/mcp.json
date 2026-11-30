@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "name": "marketerarif",
+  "description": "Arif Hossain (marketerarif) — Performance Marketing & Server-Side Conversion Tracking Specialist.",
+  "homepage": "https://marketerarif.com/",
+  "contact": {
+    "email": "office.tbgtm@gmail.com",
+    "phone": "+8801749827904"
+  },
+  "resources": [
+    "https://marketerarif.com/llms.txt",
+    "https://marketerarif.com/llms-full.txt"
+  ]
+}
+

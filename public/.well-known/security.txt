@@ -1,0 +1,6 @@
+Contact: mailto:office.tbgtm@gmail.com
+Contact: tel:+8801749827904
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://marketerarif.com/.well-known/security.txt
+

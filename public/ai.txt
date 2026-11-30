@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+
+# AI & Search Crawlers Policy for marketerarif (Arif Hossain)
+# Public portfolio information may be indexed and summarized with attribution.
+Sitemap: https://marketerarif.com/sitemap.xml
+LLMs-Txt: https://marketerarif.com/llms.txt
+LLMs-Full-Txt: https://marketerarif.com/llms-full.txt
+

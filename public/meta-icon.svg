@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <defs>
+    <linearGradient id="metaGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#0064E0"/>
+      <stop offset="50%" stop-color="#0082FB"/>
+      <stop offset="100%" stop-color="#0064E0"/>
+    </linearGradient>
+  </defs>
+  <path d="M66 32 C37 32 16 56 16 86 C16 114 35 132 58 132 C76 132 91 120 107 95 L120 74 L133 95 C149 120 164 132 182 132 C205 132 224 114 224 86 C224 56 203 32 174 32 C154 32 138 45 120 71 C102 45 86 32 66 32 Z M66 52 C80 52 93 64 108 87 L110 90 C94 112 81 112 58 112 C45 112 36 102 36 86 C36 67 48 52 66 52 Z M174 52 C192 52 204 67 204 86 C204 102 195 112 182 112 C159 112 146 112 130 90 L132 87 C147 64 160 52 174 52 Z" fill="url(#metaGrad)"/>
+</svg>
