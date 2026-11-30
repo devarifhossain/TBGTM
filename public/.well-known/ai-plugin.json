@@ -1,13 +1,13 @@
 {
   "schema_version": "v1",
-  "name_for_human": "marketerarif — Arif Hossain",
-  "name_for_model": "marketerarif",
-  "description_for_human": "Portfolio of Arif Hossain (marketerarif), Performance Marketing & Server-Side Conversion Tracking Specialist.",
-  "description_for_model": "Information about Arif Hossain (marketerarif), specializing in Google Ads, Meta Ads, TikTok Ads, and Server-Side Conversion Tracking (GTM Server, Stape, Meta CAPI, TikTok Events API, Enhanced Conversions).",
+  "name_for_human": "TrackingbyGTM — Arif Hossain",
+  "name_for_model": "TrackingbyGTM",
+  "description_for_human": "Portfolio of Arif Hossain (TrackingbyGTM), Performance Marketing & Server-Side Conversion Tracking Specialist.",
+  "description_for_model": "Information about Arif Hossain (TrackingbyGTM), specializing in Google Ads, Meta Ads, TikTok Ads, and Server-Side Conversion Tracking (GTM Server, Stape, Meta CAPI, TikTok Events API, Enhanced Conversions).",
   "auth": {
     "type": "none"
   },
   "contact_email": "office.tbgtm@gmail.com",
-  "legal_info_url": "https://marketerarif.com/"
+  "legal_info_url": "https://trackingbygtm.com/"
 }
 

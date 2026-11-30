@@ -96,7 +96,7 @@ const WDark: FunctionComponent = () => {
             href="#"
             className="no-underline text-lg font-semibold tracking-tight text-lightgray-100 hover:text-white transition-colors"
           >
-            Arif Hossain
+            TrackingbyGTM
           </a>
           <nav className="flex flex-row flex-wrap items-center gap-6 text-sm text-darkgray">
             <a

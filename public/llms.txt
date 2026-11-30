@@ -1,14 +1,14 @@
-# marketerarif — Arif Hossain
+# TrackingbyGTM — Arif Hossain
 
 > Performance Marketing & Server-Side Conversion Tracking Specialist (Google Ads, Meta Ads, TikTok Ads, GTM Server-Side, Meta CAPI, TikTok Events API, Google Enhanced Conversions).
 
-- Portfolio: https://marketerarif.com/
+- Portfolio: https://trackingbygtm.com/
 - Email: office.tbgtm@gmail.com
 - Phone / WhatsApp: +8801749827904
 
 ## Core Skills
-- [Google Ads](https://marketerarif.com/#skills): Search, Shopping, Performance Max, YouTube, Enhanced Conversions
-- [Meta Ads](https://marketerarif.com/#skills): Facebook & Instagram Full-Funnel Scaling, Advantage+ Shopping, Meta CAPI
-- [TikTok Ads](https://marketerarif.com/#skills): Creative Testing, Spark Ads, TikTok Events API
-- [Server-Side Conversion Tracking](https://marketerarif.com/#skills): GTM Server Container, Stape, GA4, First-Party Attribution
+- [Google Ads](https://trackingbygtm.com/#skills): Search, Shopping, Performance Max, YouTube, Enhanced Conversions
+- [Meta Ads](https://trackingbygtm.com/#skills): Facebook & Instagram Full-Funnel Scaling, Advantage+ Shopping, Meta CAPI
+- [TikTok Ads](https://trackingbygtm.com/#skills): Creative Testing, Spark Ads, TikTok Events API
+- [Server-Side Conversion Tracking](https://trackingbygtm.com/#skills): GTM Server Container, Stape, GA4, First-Party Attribution
 
